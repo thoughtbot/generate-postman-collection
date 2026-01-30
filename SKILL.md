@@ -8,6 +8,9 @@ You are tasked with generating or updating the Postman collection file `postman_
 
 Follow these steps:
 
+If there is no existing Postman collection file `postman_collection.json`, 
+skip to Step 2.
+
 1. **Check for API-related changes first** (to avoid unnecessary work):
    - Use `git diff` to check if there are any changes to API-related files compared to the main branch
    - Check these paths: `config/routes.rb`, `app/controllers/api/`, `spec/requests/api/`
